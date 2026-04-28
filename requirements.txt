@@ -1,0 +1,8 @@
+mcp
+qdrant-client
+sentence-transformers
+langfuse
+httpx
+python-dotenv
+torch
+numpy

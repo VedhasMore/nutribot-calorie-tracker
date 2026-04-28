@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "nutribot": {
+      "command": "python",
+      "args": [
+        "c:\\Users\\Vedhas\\JIO\\Calorie_Tracker\\server.py"
+      ],
+      "env": {}
+    }
+  }
+}
